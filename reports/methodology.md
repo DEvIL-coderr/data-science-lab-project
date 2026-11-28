@@ -16,7 +16,7 @@
 - Discount amount = `max(original price - selling price, 0)`.
 - Discount percentage = `discount amount / original price × 100`.
 - Q8 configuration balance = 50% rating percentile + 50% inverse-price percentile.
-- Q9 value-for-money score gives equal 20% weight to rating, discount percentage, storage, RAM and inverse selling price after min-max normalization. Missing rating, discount or specification components receive zero credit; Q8 ignores configurations where RAM or storage cannot be parsed.
+- Q9 value-for-money score gives equal 20% weight to rating, discount percentage, storage, RAM and inverse selling price after min-max normalization. Missing rating/discount/specification components receive zero credit; Q8 ignores configurations where RAM or storage cannot be parsed.
 - Since no Good Product label is included, Q10 creates a proxy target: a variant is Good Product when its mean rating is at least the dataset median and its mean selling price is at most the dataset median. Correlation analysis against this constructed label is partly circular, so it is descriptive only.
 
 ## 3. Fast Food
@@ -24,7 +24,7 @@
 - Menu counts use distinct item names.
 - Q8 restaurant score = 50% inverse average-calorie percentile + 50% average-protein percentile.
 - Health Risk Score (0-100): min-max normalized calories 20%, total fat 20%, saturated fat 20%, trans fat 15%, cholesterol 10%, and sodium 15%. Higher is worse relative to this dataset.
-- Restaurant health score equally averages eight normalized components: lower calories, total fat, sugar and sodium; higher fibre, protein, vitamin A, vitamin C and calcium. Missing values in these score components are filled with the overall median for the relevant nutrient.
+- Restaurant health score equally averages **nine** normalized components: lower calories, total fat, sugar and sodium; higher fibre, protein, vitamin A, vitamin C and calcium. Missing values in these score components are filled with the overall median for the relevant nutrient.
 - These composite scores are custom educational methods; they are not a clinical health assessment.
 
 ## Data limitations
