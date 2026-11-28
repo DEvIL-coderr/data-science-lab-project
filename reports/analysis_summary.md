@@ -1,6 +1,6 @@
 # Data Science Lab Project - Analysis Summary
 
-Generated: 2026-11-28 19:16 IST
+Generated: 2026-11-28 19:59 IST
 
 This report contains the first five rows of each question's result table. Complete result tables are saved as CSV files under `results/` and charts under `results/figures/`.
 
@@ -105,7 +105,111 @@ This report contains the first five rows of each question's result table. Comple
 
 ## Section 2 - Mobile Sales Dataset
 
-**Not run:** Mobile dataset not found. Run: python download_mobile_dataset.py
+### Q1 Mobile brands with the most distinct models
+
+| Brand | model_count | listing_count |
+| --- | --- | --- |
+| SAMSUNG | 205 | 695 |
+| Nokia | 82 | 212 |
+| OPPO | 73 | 243 |
+| LG | 64 | 99 |
+| GIONEE | 61 | 129 |
+
+### Q2 Top 10 mobile models by selling price
+
+| Brand | Model | Memory | Storage | Memory_GB | Storage_GB | selling_price | original_price | rating | discount_amount | discount_pct | listings |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Apple | iPhone 13 Pro Max | 6 GB | 1 TB | 6.00 | 1,024.00 | 179,900.00 |  |  |  |  | 4 |
+| SAMSUNG | Fold 2 5G | 12 GB | 256 GB | 12.00 | 256.00 | 169,999.00 |  |  |  |  | 1 |
+| Apple | iPhone 13 Pro | 6 GB | 1 TB | 6.00 | 1,024.00 | 169,900.00 |  |  |  |  | 4 |
+| Apple | iPhone 13 Pro Max | 6 GB | 512 GB | 6.00 | 512.00 | 159,900.00 |  |  |  |  | 4 |
+| SAMSUNG | Galaxy Z Fold3 5G | 12 GB | 512 GB | 12.00 | 512.00 | 157,999.00 | 179,999.00 | 4.40 | 22,000.00 | 12.22 | 2 |
+
+### Q3 Average selling price by brand
+
+| Brand | average_selling_price | products |
+| --- | --- | --- |
+| Apple | 82,879.67 | 24 |
+| Google Pixel | 60,307.56 | 9 |
+| IQOO | 37,656.67 | 1 |
+| HTC | 29,329.33 | 2 |
+| vivo | 23,923.01 | 25 |
+
+### Q4 Average discount by brand
+
+| Brand | average_discount_pct | average_discount_amount | products |
+| --- | --- | --- | --- |
+| Google Pixel | 59.99 | 17,990.00 | 9 |
+| LG | 39.27 | 11,660.47 | 64 |
+| GIONEE | 36.30 | 4,431.62 | 61 |
+| Lenovo | 34.33 | 3,901.76 | 55 |
+| Motorola | 27.98 | 10,594.78 | 50 |
+
+### Q5 Highest average brand ratings and price
+
+| Brand | average_rating | average_selling_price | products |
+| --- | --- | --- | --- |
+| Apple | 4.55 | 82,879.67 | 24 |
+| Google Pixel | 4.52 | 60,307.56 | 9 |
+| IQOO | 4.40 | 37,656.67 | 1 |
+| realme | 4.38 | 15,779.07 | 54 |
+| vivo | 4.35 | 23,923.01 | 25 |
+
+### Q6 Storage capacity versus selling price
+
+| Storage_GB | average_selling_price | median_selling_price | models |
+| --- | --- | --- | --- |
+| 0.00 | 2,925.00 | 2,925.00 | 1.00 |
+| 0.00 | 1,949.00 | 1,949.00 | 2.00 |
+| 0.00 | 2,204.67 | 2,290.00 | 2.00 |
+| 0.00 | 2,377.33 | 2,340.00 | 2.00 |
+| 0.00 | 2,282.00 | 2,282.00 | 1.00 |
+
+### Q7 Top discount amounts and percentages
+
+| Brand | Model | Memory | Storage | Memory_GB | Storage_GB | selling_price | original_price | rating | discount_amount | discount_pct | listings |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Motorola | Razr | 6 GB | 128 GB | 6.00 | 128.00 | 74,999.00 | 149,999.00 | 3.80 | 75,000.00 | 50.00 | 2 |
+| Motorola | Razr 5G | 8 GB | 256 GB | 8.00 | 256.00 | 89,999.00 | 149,999.00 | 4.00 | 60,000.00 | 40.00 | 1 |
+| ASUS | ROG | 8 GB | 128 GB | 8.00 | 128.00 | 26,499.00 | 83,999.00 | 4.30 | 57,500.00 | 68.45 | 1 |
+| LG | Wing | 8 GB | 128 GB | 8.00 | 128.00 | 29,999.00 | 80,000.00 | 4.20 | 50,001.00 | 62.50 | 2 |
+| Apple | iPhone XS Max | 4 GB | 256 GB | 4.00 | 256.00 | 78,999.00 | 124,900.00 | 4.60 | 45,901.00 | 36.75 | 3 |
+
+### Q8 Best balance of memory, storage, price and rating
+
+| Memory | Storage | Memory_GB | Storage_GB | average_selling_price | average_rating | products | rating_score | price_score | balance_score |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 100 MB | 100 MB | 0.10 | 0.10 | 1,949.00 | 5.00 | 1 | 100.00 | 90.45 | 95.22 |
+| 0 MB | Expandable Upto 16 GB | 0.00 | 16.00 | 1,882.00 | 4.30 | 1 | 65.85 | 93.26 | 79.56 |
+| 10 MB | 2 MB | 0.01 | 0.00 | 2,290.00 | 4.30 | 1 | 65.85 | 85.39 | 75.62 |
+| 10 MB | 1 MB | 0.01 | 0.00 | 1,949.00 | 4.25 | 2 | 57.93 | 90.45 | 74.19 |
+| 4 MB | 8 MB | 0.00 | 0.01 | 1,612.50 | 4.20 | 1 | 50.61 | 97.75 | 74.18 |
+
+### Q9 Top 10 best value for money models
+
+| Brand | Model | Memory | Storage | Memory_GB | Storage_GB | selling_price | original_price | rating | discount_amount | discount_pct | listings | rating_component | discount_component | storage_component | memory_component | price_component | value_score |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ASUS | ROG | 8 GB | 128 GB | 8.00 | 128.00 | 26,499.00 | 83,999.00 | 4.30 | 57,500.00 | 68.45 | 1 | 73.08 | 96.94 | 12.50 | 25.00 | 85.75 | 58.65 |
+| LG | Wing | 8 GB | 128 GB | 8.00 | 128.00 | 29,999.00 | 80,000.00 | 4.20 | 50,001.00 | 62.50 | 2 | 69.23 | 88.51 | 12.50 | 25.00 | 83.79 | 55.81 |
+| LG | G8X | 6 GB | 128 GB | 6.00 | 128.00 | 27,990.00 | 70,000.00 | 4.40 | 42,010.00 | 60.01 | 1 | 76.92 | 84.99 | 12.50 | 18.75 | 84.91 | 55.62 |
+| Motorola | Z2 Force | 6 GB | 64 GB | 6.00 | 64.00 | 14,999.00 | 44,999.00 | 4.10 | 30,000.00 | 66.67 | 1 | 65.38 | 94.42 | 6.25 | 18.75 | 92.17 | 55.40 |
+| GIONEE | Marathon M5 Plus | 3 GB | 64 GB | 3.00 | 64.00 | 11,832.33 | 28,099.00 | 4.10 | 19,600.00 | 69.75 | 3 | 65.38 | 98.79 | 6.25 | 9.38 | 93.95 | 54.75 |
+
+### Q10 Factors associated with the heuristic Good Product label
+
+| factor | correlation_with_good_product | absolute_correlation |
+| --- | --- | --- |
+| rating | 0.26 | 0.26 |
+| selling_price | -0.20 | 0.20 |
+| discount_amount | -0.18 | 0.18 |
+| Storage_GB | -0.12 | 0.12 |
+| Memory_GB | -0.09 | 0.09 |
+
+### Q10 Label definition and threshold
+
+| label | rule | median_rating_threshold | median_selling_price_threshold | good_product_count | variant_count |
+| --- | --- | --- | --- | --- | --- |
+| Good_Product | average rating >= dataset median AND average selling price <= dataset median | 4.30 | 13,990.00 | 182 | 1172 |
 
 ## Section 3 - Fast Food Dataset
 
@@ -217,6 +321,14 @@ This report contains the first five rows of each question's result table. Comple
 - Bowling economy is recalculated from runs conceded and legal balls after converting cricket over notation (e.g. 3.5 = 23 balls).
 - Q9 uses percentile ranks: runs 40%, strike rate 25%, boundary runs 25%, balls faced 10%.
 - Q10 includes players with both at least one recorded run and one wicket. Match Impact Score weights runs 25%, wickets 25%, strike rate 15%, inverse economy 15%, boundary runs 10%, and batting win rate 10%.
+### Section 2 - Mobile Sales Dataset
+
+- The public dataset uses Flipkart mobile listings and has Brand, Model, Memory, Storage, Rating, Selling Price and Original Price fields.
+- Duplicate colour listings are collapsed to Brand + Model + Memory + Storage variants using mean price/rating; Q1 counts distinct model names per brand. Ratings of 0 are treated as unrated.
+- Memory and storage values are converted to GB (1 TB = 1024 GB; 1024 MB = 1 GB). Q8 excludes variants without a parseable RAM or storage value.
+- Discount amount = max(Original Price - Selling Price, 0); discount percentage = discount amount / Original Price × 100. Missing original prices remain missing for discount calculations.
+- Q8 balance score weights rating percentile and inverse selling-price percentile equally (50% each). Q9 value score equally weights rating, discount percentage, storage, RAM and inverse selling price after min-max normalization; missing rating/discount/specification values receive zero credit for that component.
+- The source dataset does not contain a Good Product target column. Q10 creates an exploratory proxy: rating >= median rating AND selling price <= median selling price. Its correlations are therefore partly circular and must not be interpreted as independent predictive evidence.
 ### Section 3 - Fast Food Dataset
 
 - The Health Risk Score is an educational, dataset-relative index (0-100) using min-max normalized calories 20%, total fat 20%, saturated fat 20%, trans fat 15%, cholesterol 10%, and sodium 15%. A higher score means higher relative risk within this dataset; it is not a medical standard.

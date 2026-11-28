@@ -37,7 +37,7 @@ def main() -> None:
 
     report = [
         "# Data Science Lab Project - Analysis Summary",
-        f"\nGenerated: {datetime.now(ZoneInfo("Asia/Kolkata")).strftime('%Y-%m-%d %H:%M IST')}",
+        f"\nGenerated: {datetime.now(ZoneInfo('Asia/Kolkata')).strftime('%Y-%m-%d %H:%M IST')}",
         "\nThis report contains the first five rows of each question's result table. Complete result tables are saved as CSV files under `results/` and charts under `results/figures/`.",
         "\n" + "\n".join(sections),
         "\n## Methodology and interpretation notes\n",
