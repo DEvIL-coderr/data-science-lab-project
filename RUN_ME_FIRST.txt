@@ -1,0 +1,10 @@
+DATA SCIENCE LAB PROJECT
+
+1. Extract this ZIP to a folder.
+2. Open PowerShell in that folder.
+3. Run: .\run_project.bat
+   (This installs dependencies, downloads the public mobile dataset, and runs all 30 analyses.)
+4. Read reports\analysis_summary.md and browse the results\ folders.
+5. For GitHub submission, follow REMOTE_SETUP.md.
+
+Note: The mobile dataset is downloaded at runtime and is intentionally not bundled in this ZIP. If download is blocked on your network, use the dataset source URL in DATASET_SOURCES.md and save the CSV as data\raw\mobile_sales_dataset.csv.
